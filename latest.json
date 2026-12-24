@@ -1,7 +1,7 @@
 {
-  "version": "1.2",
-  "file": "PCShare_v1.2.update",
-  "sha256": "9aa19d0b9a1446eecf74ce6e9a0552a869958294f3467f2eef79dd3fa8d5eb7a",
-  "notes": "・新しい版が出たときに、ボタン1つで更新できるようになりました",
-  "signature": "4d149694442188b07b1568333f55f68b898ab2c32507fd79857a36f94e848af919bd738c42246bcdfa68cf4fb164697344c45ea74380a6c4a30ff839d54e6603"
+  "version": "1.3",
+  "file": "PCShare_v1.3.update",
+  "sha256": "b6b8f241fc85ae84027fbbe539db8d31b5a182a48db6a310112bc4452c7a282a",
+  "notes": "・スマホの写真が、横倒しで貼り付けられることがある問題を直しました\n・届いた動画やファイルも、Ctrl+V で貼り付けられるようになりました\n・PCでコピーした文章を、同じWi-Fiの他の端末から読み取れないようにしました",
+  "signature": "ae1479b1ae430834e384f51965a8b0b95fde513f9f232cf49ec95301f91d00735d6cf6b9888bb331e5fd102fbc60cee2046b37c0b189414f3863598c2dd1c709"
 }
