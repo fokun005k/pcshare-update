@@ -1,7 +1,7 @@
 {
-  "version": "1.3",
-  "file": "PCShare_v1.3.update",
-  "sha256": "b6b8f241fc85ae84027fbbe539db8d31b5a182a48db6a310112bc4452c7a282a",
-  "notes": "・スマホの写真が、横倒しで貼り付けられることがある問題を直しました\n・届いた動画やファイルも、Ctrl+V で貼り付けられるようになりました\n・PCでコピーした文章を、同じWi-Fiの他の端末から読み取れないようにしました",
-  "signature": "ae1479b1ae430834e384f51965a8b0b95fde513f9f232cf49ec95301f91d00735d6cf6b9888bb331e5fd102fbc60cee2046b37c0b189414f3863598c2dd1c709"
+  "version": "1.4",
+  "file": "PCShare_v1.4.update",
+  "sha256": "7dad09cbe5cbd92dd0dd9c8fd177153d20765e530ea24234d216efa12974c632",
+  "notes": "・PCからスマホ(iPhone・Android)へ、写真・動画・ファイル・文章を送れるようになりました\n・使い方: 青い「PS」アイコンをダブルクリックして、出てきたQRコードをスマホのカメラで読み取ります\n・前の版でスマホのページをブックマークした方は、QRコードを1回読み取り直してください(スマホから送るだけなら、そのまま使えます)",
+  "signature": "f24572e967f97e1a73aa14945127a49f814e1f9ecd8d81b7d6b63e3cbe78933ab449cc72b5f7ccdfb719291a13d6d9f1f0ddef3159a00fae4412fbd38acf9e08"
 }
